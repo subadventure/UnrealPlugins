@@ -13,7 +13,7 @@ The project is designed as a ready-to-open technical showcase. Both demo actors 
 ## Platform Support
 
 - **Currently supported:** Windows
-- **Unreal Engine:** 5.8.4
+- **Unreal Engine:** 5.8.2
 
 The project is currently developed and tested on Windows.
 Linux and macOS are not officially supported at this time.
@@ -21,7 +21,7 @@ Linux and macOS are not officially supported at this time.
 
 ### Requirements
 
-- Unreal Engine **5.8.4**
+- Unreal Engine **5.8.2**
 - Visual Studio with C++ development support
 - Windows
 - NVIDIA GPU recommended for the provided llama.cpp build
@@ -29,7 +29,7 @@ Linux and macOS are not officially supported at this time.
 ### 1. Open the Project
 
 1. Download or clone this repository.
-2. Open `PluginShowcase.uproject` using Unreal Engine 5.8.2.
+2. Open `Blank.uproject` using Unreal Engine 5.8.2.
 3. Open the default level.
 
 ### 2. Find the Demo Actors
